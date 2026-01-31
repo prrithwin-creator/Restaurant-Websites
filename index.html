@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Food website</title>
+<!----------Stylesheet------------->
+<link rel="stylesheet" href="style.css">
+<!--------Font Awesome cdn---------->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.css">
+</head>
+<body>
+<!----------------Header---------------------->
+<div class="main-header" id="home">
+    <div class="nav">
+    <div class="logo">
+    <h1>Kabbab <SPAN>.Ghor</SPAN></h1>
+</div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#catagories">Catagories</a></li>
+<li><a href="#menu">menu</a></li>
+<li><a href="#blog">Blog</a></li>
+<li><a href="#contact">Contact</a></li>
+<li>
+<button class="nav-btn" style="display: none;">Book a Table</button>
+</li>
+</ul>
+<button class="nav-btn-2">Book a Table</button>
+<i class="fa fa-bars"></i>
+</div>
+<div class="header">
+    <div class="content">
+    <h4><span>45%</span> off for this weekend only</h4>
+    <h1>We Prepare Delicious <span>Food</span></h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae magnam eveniet blanditiis?</p>
+   <button>Book a Table</button>
+
+    </div>
+    </div>
+
+</div>
+<!----------------Future Section---------------------->
+<div class="wrapper">
+    <div class="features">
+    <div class="features_cards">
+    <div class="features_card">
+    <img src="img/91.png" alt="">
+    <h2>Live Wine Function</h2>
+    <p>Unlimited alcoholic drink</p>
+    </div>
+    <div class="features_card">
+    <img src="img/92.png" alt="">
+    <h2>Book dinning table</h2>
+    <p>money back guarantee</p>
+    </div>
+    <div class="features_card">
+    <img src="img/93.png" alt="">
+    <h2>Master chef timing</h2>
+    <p>Away available timing</p>
+    </div>
+    <div class="features_card">
+    <img src="img/94.png" alt="">
+    <h2>Blalanced diet food</h2>
+    <p>Food Is an important parts</p>
+    </div>
+    </div>
+    </div>
+    </div>
+
+<!----------------catagories Section---------------------->
+
+<div class="wrapper">
+    <div class="catagories" id="catagories">
+    <div class="section-title">catagories</div>
+    <div class="catagories_cards">
+    <div class="catagories_card">
+    <img src="img/1.jpg" alt="">
+    <div class="content">
+    <h4>Breakfast</h4>
+    <h2>Chicken <span>Pasta</span></h2>
+    </div>
+    </div>
+    <div class="catagories_card">
+        <img src="img/2.jpg" alt="">
+        <div class="content">
+        <h4>Lunch</h4>
+        <h2>Mutton<span>Rice</span></h2>
+        </div>
+        </div>
+        <div class="catagories_card">
+            <img src="img/3.jpg" alt="">
+            <div class="content">
+            <h4>Starters</h4>
+            <h2>Combo <span>Starters</span></h2>
+            </div>
+            </div>  
+            <div class="catagories_card">
+                <img src="img/4.jpg" alt="">
+                <div class="content">
+                <h4>Dinner</h4>
+                <h2>Chicken <span>Biriyani</span></h2>
+                </div>
+                </div>           
+    </div>
+    </div>
+    </div>
+
+<!----------------Top Dishes Section---------------------->
+<div class="top_dishes_wrapper wrapper" id="menu">
+    <div class="top_dishes">
+    <h1 class="section-title">Special Dishes</h1>
+    <div class="dishes-catagories">
+    <button data-filter="all">all</button>
+    <button data-filter=".Breakfast">Breakfast</button>
+    <button data-filter=".Lunch">Lunch</button>
+    <button data-filter=".Starters">Staters</button>
+    <button data-filter=".Dinner">Dinner</button>
+    </div>
+    <div class="dishes_cards container">
+    <div class="mix Breakfast">
+    <div class="dish_card">
+    <img src="img/5.jpg" alt="">
+    <div class="dish_details">
+        <h4>Fresh Green Orenge pizza</h4>
+        <div class="icons">
+        <i class="fa fa-star"></i>
+        <i class="fa fa-star"></i>
+        <i class="fa fa-star"></i>
+        <i class="fa fa-star"></i>
+        <i class="fa fa-star"></i>
+        </div>
+        <p>price: $8</p>
+</div>
+</div>
+</div>
+<div class="mix Lunch">
+<div class="dish_card">
+    <img src="img/6.jpg" alt="">
+    <div class="dish_details">
+    <h4>Fresh Green Orenge pizza</h4>
+    <div class="icons">
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    </div>
+    <p>price: $8</p>
+</div>
+</div>
+</div>
+<div class="mix Breakfast">
+<div class="dish_card">
+    <img src="img/7.jpg" alt="">
+    <div class="dish_details">
+    <h4>Fresh Green Orenge pizza</h4>
+    <div class="icons">
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    </div>
+    <p>price: $8</p>
+</div>
+</div>
+</div>
+<div class="mix Starters">
+<div class="dish_card">
+    <img src="img/8.jpg" alt="">
+    <div class="dish_details">
+    <h4>Fresh Green Orenge pizza</h4>
+    <div class="icons">
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    </div>
+    <p>price: $8</p>
+</div>
+</div>
+</div>
+<div class="mix Breakfast">
+<div class="dish_card">
+    <img src="img/9.jpg" alt="">
+    <div class="dish_details">
+    <h4>Fresh Green Orenge pizza</h4>
+    <div class="icons">
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    </div>
+    <p>price: $8</p>
+</div>
+</div>
+</div>
+<div class="mix Breakfast">
+<div class="dish_card">
+    <img src="img/10.jpg" alt="">
+    <div class="dish_details">
+    <h4>Fresh Green Orenge pizza</h4>
+    <div class="icons">
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    </div>
+    <p>price: $8</p>
+</div>
+</div>
+</div>
+<div class="mix Lunch">
+<div class="dish_card">
+    <img src="img/2.jpg" alt="">
+    <div class="dish_details">
+    <h4>Fresh Green Orenge pizza</h4>
+    <div class="icons">
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    </div>
+    <p>price: $8</p>
+</div>
+</div>
+</div>
+<div class="mix Starters">
+<div class="dish_card">
+    <img src="img/3.jpg" alt="">
+    <div class="dish_details">
+    <h4>Fresh Green Orenge pizza</h4>
+    <div class="icons">
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    </div>
+    <p>price: $8</p>
+    </div>
+</div>
+</div>
+<div class="mix Dinner">
+<div class="dish_card">
+    <img src="img/4.jpg" alt="">
+    <div class="dish_details">
+    <h4>Fresh Green Orenge pizza</h4>
+    <div class="icons">
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    </div>
+    <p>price: $8</p>
+</div>
+</div>
+</div>
+<div class="mix Dinner">
+<div class="dish_card">
+    <img src="img/8.jpg" alt="">
+    <div class="dish_details">
+    <h4>Fresh Green Orenge pizza</h4>
+    <div class="icons">
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    </div>
+    <p>price:$7</p>
+</div>
+</div>
+</div>
+<div class="mix Breakfast">
+<div class="dish_card">
+    <img src="img/9.jpg" alt="">
+    <div class="dish_details">
+    <h4>Fresh Green Orenge pizza</h4>
+    <div class="icons">
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    </div>
+    <p>price: $360</p>
+</div>
+</div>
+</div>
+<div class="mix Lunch">
+<div class="dish_card">
+    <img src="img/10.jpg" alt="">
+    <div class="dish_details">
+    <h4>Fresh Green Orenge pizza</h4>
+    <div class="icons">
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    <i class="fa fa-star"></i>
+    </div>
+    <p>price: $200</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+
+<!----------------blog Section---------------------->
+<div class="wrapper" id="blog">
+    <div class="blog">
+    <div class="section-title">Top Dishes</div>
+    
+    <div class="blog_cards">
+    <div class="swiper">   
+    <div class="swiper-wrapper">
+    <div class="swiper-slide">
+    <div class="blog_card">
+    <img src="img/2.jpg" alt="">
+    <h4>The Hot Delicious Dish</h4>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia, vitae.</p>
+    <button>Read More</button>
+    </div>
+    </div>
+    <div class="swiper-slide">
+    <div class="blog_card">
+    <img src="img/3.jpg" alt="">
+    <h4>The Hot Delicious Dish</h4>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia, vitae.</p>
+    <button>Read More</button>
+    </div>
+    </div>
+    <div class="swiper-slide">
+    <div class="blog_card">
+    <img src="img/4.jpg" alt="">
+    <h4>The Hot Delicious Dish</h4>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia, vitae.</p>
+    <button>Read More</button>
+    </div>
+    </div>
+    <div class="swiper-slide">
+    <div class="blog_card">
+    <img src="img/5.jpg" alt="">
+    <h4>The Hot Delicious Dish</h4>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia, vitae.</p>
+    <button>Read More</button>
+    
+    </div>
+    </div>  
+    <div class="swiper-slide">
+    <div class="blog_card">
+    
+    <img src="img/3.jpg" alt="">
+    <h4>The Hot Delicious Dish</h4>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia, vitae.</p>
+    <button>Read More</button>
+    
+    </div> 
+    </div>
+    <div class="swiper-slide">
+        <div class="blog_card">
+        
+        <img src="img/4.jpg" alt="">
+        <h4>The Hot Delicious Dish</h4>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia, vitae.</p>
+        <button>Read More</button>
+        
+        </div> 
+        </div>
+        <div class="swiper-slide">
+            <div class="blog_card">
+            
+            <img src="img/5.jpg" alt="">
+            <h4>The Hot Delicious Dish</h4>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia, vitae.</p>
+            <button>Read More</button>
+            
+            </div> 
+            </div>
+            <div class="swiper-slide">
+                <div class="blog_card">
+                <img src="img/7.jpg" alt="">
+                <h4>The Hot Delicious Dish</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia, vitae.</p>
+                <button>Read More</button>
+                
+                </div> 
+                </div>
+    </div>
+    </div>
+    </div>
+    </div>
+
+</div>
+
+
+
+
+<div class="wrapper" id="contact">
+    <div class="footer">
+        <div class="footer_intro">
+            <div class="logo">
+                <h1>Kabbab<span>.Ghor</span></h1>
+            </div>
+            <p>we make Delicious food. Lorem ipsum dolor sit amet.</p>
+        </div>
+        <div class="footer_links">
+            <h4>Services</h4>
+            <div>
+                <a href="#">About RESTA</a>
+                <a href="#">FAQ's</a>
+                <a href="#">Contact</a>
+                <a href="#">News</a>
+            </div>
+        </div>
+        <div class="footer_links">
+            <h4>Nav Links</h4>
+            <div>
+                <a href="#">Payment Policy</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Shipping Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
+        <div class="footer_links">
+            <h4>contact</h4>
+            <div>
+                <p><i class="fa-solid fa-location"></i> 7 Green lake </p>
+                <p><i class="fa-solid fa-phone"></i>+1 10125 12515</p>
+                <p><i class="fa-solid fa-envelope"></i>example@gmail.com</p>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+<!-------------------------Swiper Slider CDN--------------------------->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+
+<!-------------------------Mix ITUp CDN--------------------------->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mixitup/3.3.1/mixitup.min.js"></script>
+
+
+<!----------------show menu---------------------->
+
+<script>
+   var mixer = mixitup('.container');
+
+//------------------Show Menu-------------------//
+let bars = document.querySelector(".nav .fa-bars")
+let menu = document.querySelector(".nav ul")
+bars.addEventListener("click",function(){
+menu.classList.toggle("showmenu")
+})
+//-----------------Swiper Slider----------------//
+var swiper = new Swiper('.swiper',{
+slidesPerView:4,
+spaceBetween: 150,
+autoplay:{
+delay: 1200
+},
+speed:2000,
+loop:true,
+breakpoints:{
+0:{
+slidesPerView:1,
+spaceBetween: 40
+},
+768:{
+    slidesPerView:2,
+    spaceBetween: 70  
+},
+1100:{
+    slidesPerView:3,
+    spaceBetween:120  
+},
+1300:{
+    slidesPerView:4,
+    spaceBetween: 170  
+},
+}
+})
+    </script>
+
+</body>
+</html>
